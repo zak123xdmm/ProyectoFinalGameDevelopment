@@ -39,7 +39,7 @@
         fail('Actualiza tu navegador para descargar y abrir el juego.');
         return;
       }
-      const manifest = await fetch('Build/assets.json');
+      const manifest = await fetch('Build/assets.json', { cache: 'no-cache' });
       if (!manifest.ok) throw new Error('Falta el manifiesto del juego.');
       const { data, code } = await manifest.json();
       const totalBytes = data.bytes + code.bytes;
