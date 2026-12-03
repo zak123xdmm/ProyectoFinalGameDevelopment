@@ -1,21 +1,21 @@
 {
   "data": {
     "parts": [
-      "SitioWeb.ecd8ce6abc6f.data.pack01",
-      "SitioWeb.ecd8ce6abc6f.data.pack02",
-      "SitioWeb.ecd8ce6abc6f.data.pack03",
-      "SitioWeb.ecd8ce6abc6f.data.pack04"
+      "SitioWeb.a06093242398.data.pack01",
+      "SitioWeb.a06093242398.data.pack02",
+      "SitioWeb.a06093242398.data.pack03",
+      "SitioWeb.a06093242398.data.pack04"
     ],
-    "bytes": 20200862,
+    "bytes": 20200951,
     "type": "application/octet-stream"
   },
   "code": {
     "parts": [
-      "SitioWeb.84e352f5bee4.wasm.pack01",
-      "SitioWeb.84e352f5bee4.wasm.pack02",
-      "SitioWeb.84e352f5bee4.wasm.pack03"
+      "SitioWeb.76726f3e7ea9.wasm.pack01",
+      "SitioWeb.76726f3e7ea9.wasm.pack02",
+      "SitioWeb.76726f3e7ea9.wasm.pack03"
     ],
-    "bytes": 12503659,
+    "bytes": 12505236,
     "type": "application/wasm"
   }
 }
