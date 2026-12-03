@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Juega Ruta Burger en el navegador. Acompaña a Cheems en seis distritos, recoge las hamburguesas y entrega el pedido.">
+  <meta name="theme-color" content="#101e18">
+  <title>Ruta Burger Deluxe · Juega con Cheems</title>
+  <link rel="icon" href="media/burger.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="unity-web.js"></script>
+</head>
+<body>
+  <a class="sr-skip" href="#jugar">Ir al juego</a>
+  <header class="top">
+    <div class="shell nav">
+      <a class="brand" href="#inicio"><img src="media/burger.svg" alt="" width="36" height="36">Ruta Burger</a>
+      <nav aria-label="Navegación"><a href="#distritos">Distritos</a><a href="#trailer">Tráiler</a><a href="#controles">Controles</a></nav>
+      <a class="nav-play" href="#jugar">Jugar</a>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="shell hero-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">LA AVENTURA DE CHEEMS</p>
+          <h1 id="titulo">RUTA<br><span>BURGER</span></h1>
+          <p class="hero-description">Recoge hamburguesas, esquiva gatos y entrega el pedido a tiempo. Seis distritos te esperan.</p>
+          <div class="actions"><a class="button primary" href="#jugar">Jugar en el navegador</a><a class="button soft" href="#trailer">Ver tráiler</a></div>
+        </div>
+        <div class="mascot"><img src="media/cheems.webp" alt="Cheems, el repartidor de Ruta Burger" width="500" height="500" fetchpriority="high"></div>
+      </div>
+    </section>
+    <section class="play-section" id="jugar" aria-labelledby="play-title">
+      <div class="shell">
+        <div class="section-head"><div><p class="eyebrow"> JUEGO EN NAVEGADOR</p><h2 id="play-title">Tu próximo reparto</h2></div><p>Juega con teclado. La primera carga puede tardar según tu conexión.</p></div>
+        <div class="arcade" id="arcade">
+          <div id="game-card" class="game-card">
+            <div><h3>Ruta Burger Deluxe</h3><button id="game-start" class="button primary" type="button">Iniciar juego</button></div>
+          </div>
+        </div>
+        <div id="game-actions" class="game-actions" hidden>
+          <button type="button" id="game-fullscreen">Pantalla completa</button>
+          <a href="juego/" target="_blank" rel="noopener">Abrir en otra pestaña</a>
+          <button type="button" id="game-unload">Cerrar juego</button>
+        </div>
+        <p id="game-status" class="feedback" role="status"></p>
+        <noscript><p>Activa JavaScript para iniciar el juego.</p></noscript>
+      </div>
+    </section>
+    <section class="worlds" id="distritos" aria-labelledby="worlds-title">
+      <div class="shell">
+        <div class="section-head"><div><h2 id="worlds-title">Seis distritos</h2></div><p>Del jardín al festival, cada entrega cambia el recorrido.</p></div>
+        <div class="district-grid">
+          <article><img src="media/jardin.webp" alt="Ilustración del jardín en flor" width="1600" height="900" loading="lazy"><div><h3>Jardín de los cerezos</h3><p>Aprende la ruta entre senderos, faroles y tarimas bajas.</p></div></article>
+          <article><img src="media/puerto.webp" alt="Ilustración del faro y el puerto" width="1600" height="900" loading="lazy"><div><h3>Puerto del faro</h3><p>Cruza el agua en plataformas móviles y aprovecha el doble salto.</p></div></article>
+          <article><img src="media/mercado.webp" alt="Ilustración del mercado iluminado" width="1600" height="900" loading="lazy"><div><h3>Mercado nocturno</h3><p>Sortea las patrullas y recoge pedidos entre los puestos.</p></div></article>
+          <article><img src="media/bambu.webp" alt="Ilustración del camino entre bambúes" width="1600" height="900" loading="lazy"><div><h3>Bosque de bambú</h3><p>Usa los trampolines para alcanzar las plataformas altas.</p></div></article>
+          <article><img src="media/cantera.webp" alt="Ilustración de la cantera al atardecer" width="1600" height="900" loading="lazy"><div><h3>Cantera del sol</h3><p>Sube con los elevadores de carga y explora las terrazas de arenisca.</p></div></article>
+          <article><img src="media/festival.webp" alt="Ilustración del puente del festival" width="1600" height="900" loading="lazy"><div><h3>Festival de los faroles</h3><p>Cruza el puente y encadena saltos para la última entrega.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="trailer" id="trailer" aria-labelledby="trailer-title">
+      <div class="shell"><div class="section-head"><h2 id="trailer-title">Tráiler</h2><p>Un avance cinematográfico con ilustraciones de los seis distritos.</p></div>
+        <video controls playsinline preload="none" poster="media/trailer-portada.webp" width="1280" height="720">
+          <source src="media/trailer.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+    <section class="controls shell" id="controles" aria-labelledby="controls-title">
+      <h2 id="controls-title">Controles</h2>
+      <dl><div><dt><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>Moverse</dd></div>
+      <div><dt><kbd>Espacio</kbd></dt><dd>Saltar / doble salto</dd></div>
+      <div><dt><kbd>Shift</kbd></dt><dd>Correr</dd></div>
+      <div><dt><kbd>Q</kbd> <kbd>E</kbd></dt><dd>Girar la cámara</dd></div>
+      <div><dt><kbd>F</kbd></dt><dd>Ladrar</dd></div><div><dt><kbd>Esc</kbd> <kbd>P</kbd></dt><dd>Pausar</dd></div></dl>
+    </section>
+  </main>
+  <footer><div class="shell foot"><a class="brand" href="#inicio"><img src="media/burger.svg" alt="" width="30" height="30">Ruta Burger</a><span>La aventura de Cheems</span></div></footer>
+</body>
+</html>

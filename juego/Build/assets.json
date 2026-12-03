@@ -1,0 +1,21 @@
+{
+  "data": {
+    "parts": [
+      "SitioWeb.data.pack01",
+      "SitioWeb.data.pack02",
+      "SitioWeb.data.pack03",
+      "SitioWeb.data.pack04"
+    ],
+    "bytes": 20200798,
+    "type": "application/octet-stream"
+  },
+  "code": {
+    "parts": [
+      "SitioWeb.wasm.pack01",
+      "SitioWeb.wasm.pack02",
+      "SitioWeb.wasm.pack03"
+    ],
+    "bytes": 12503791,
+    "type": "application/wasm"
+  }
+}

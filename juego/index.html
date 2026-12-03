@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jugar a Ruta Burger</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#14221b;color:#fdf4df;font:1rem system-ui,sans-serif}
+#unity-canvas{display:block;width:100%;height:100%;outline:none}#overlay{position:absolute;inset:0;display:grid;place-items:center;background:#14221b}
+[hidden]{display:none!important}.notice{width:min(30rem,88%);text-align:center}progress{width:100%;accent-color:#ffc06b}a{color:#ffc06b}
+</style>
+<script defer src="player.js"></script>
+</head>
+<body>
+<canvas id="unity-canvas" tabindex="0" aria-label="Ruta Burger"></canvas>
+<div id="overlay"><div class="notice">
+<p id="status" role="status">Cargando Ruta Burger…</p><progress id="progress" max="1" value="0"></progress>
+<p id="retry" hidden><a href="./">Reintentar</a></p>
+</div></div>
+</body>
+</html>

@@ -10,8 +10,8 @@ En GitHub abre **Settings → Pages → Deploy from a branch**, elige esa rama
 y selecciona **/(root)**.
 
 El archivo `.nojekyll` conserva la publicación estática. Los archivos de
-Unity están en `juego/Build/` y no requieren encabezados Brotli
-personalizados. Las rutas son relativas y funcionan bajo la ruta del
+Unity están en `juego/Build/`. El cargador reúne las partes comprimidas
+y las descomprime en el navegador sin encabezados especiales. Las rutas son relativas y funcionan bajo la ruta del
 repositorio.
 
 ## Prueba local
